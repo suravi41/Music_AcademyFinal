@@ -1,0 +1,163 @@
+@charset "UTF-8";
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to bottom right, #fff5f8, #ffe9ec);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    color: #333;
+}
+
+.login-container {
+    width: 340px;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+    background: #ffffff;
+    border: 2px solid #ffd6e9;
+    transition: transform 0.3s;
+}
+
+.login-container:hover {
+    transform: scale(1.01);
+}
+
+.top-box {
+    background: linear-gradient(to right, #ff6ec4, #ff9a9e);
+    color: white;
+    text-align: center;
+    padding: 28px 20px 18px;
+    position: relative;
+    border-bottom: 2px solid #ffd6e9;
+}
+
+.signup-text {
+    margin: 0;
+    font-size: 15px;
+}
+
+.signup-btn {
+    margin-top: 10px;
+    padding: 8px 20px;
+    background: white;
+    color: #ff4081;
+    font-weight: bold;
+    border-radius: 20px;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 13.5px;
+    transition: all 0.3s ease;
+    border: 1px solid #ffd6e9;
+}
+
+.signup-btn:hover {
+    background: #ffe3f0;
+    transform: translateY(-2px);
+}
+
+.login-form-box {
+    padding: 24px 20px;
+    text-align: center;
+}
+
+.login-form-box h2 {
+    margin-bottom: 20px;
+    color: #ff4081;
+    font-size: 22px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.login-form .input-group {
+    display: flex;
+    align-items: center;
+    margin-bottom: 14px;
+    border: 1px solid #ffd2e8;
+    border-radius: 25px;
+    padding: 8px 14px;
+    background-color: #fff3f8;
+    transition: border 0.3s ease;
+}
+
+.login-form .input-group:focus-within {
+    border-color: #ff4081;
+    background-color: #ffe0f0;
+}
+
+.login-form .input-group input {
+    border: none;
+    background: transparent;
+    outline: none;
+    flex: 1;
+    padding: 8px;
+    font-size: 13.5px;
+    color: #333;
+}
+
+.login-form .icon {
+    font-size: 16px;
+    margin-right: 10px;
+    color: #ff4081;
+}
+
+.login-btn {
+    width: 100%;
+    background: linear-gradient(to right, #ff6ec4, #ff9a9e);
+    color: white;
+    border: none;
+    padding: 10px;
+    font-size: 15px;
+    border-radius: 25px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: all 0.3s;
+    font-weight: bold;
+}
+
+.login-btn:hover {
+    background: linear-gradient(to right, #ff9a9e, #ff6ec4);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(255, 105, 180, 0.4);
+}
+
+.forgot-link {
+    margin-top: 12px;
+    font-size: 12.5px;
+}
+
+.forgot-link a {
+    color: #ff4081;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.forgot-link a:hover {
+    color: #ff80ab;
+}
+
+/* Error message styling */
+.error-message {
+    color: #d8000c;
+    background-color: #ffd2d2;
+    border: 1px solid #d8000c;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    font-weight: 600;
+    text-align: center;
+    font-size: 13px;
+}
+
+/* Musical note accent */
+.top-box::after {
+    content: "♫";
+    position: absolute;
+    font-size: 24px;
+    opacity: 0.15;
+    right: 18px;
+    bottom: 8px;
+}
